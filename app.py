@@ -142,7 +142,7 @@ with st.sidebar:
 
     st.divider()
     st.markdown(
-        "🔗 [GitHub](https://github.com/mathmasago) · "
+        "🔗 [GitHub](https://github.com/matheusIACreator) · "
         "Built with FastAPI + scikit-learn + sentence-transformers"
     )
 
