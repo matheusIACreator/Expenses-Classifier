@@ -1,0 +1,25 @@
+# ─── Geração do dataset ───────────────────────────────────────────────────────
+anthropic>=0.40.0              # gerador de dataset via API (opcional)
+requests>=2.31.0               # gerador via Ollama local (opcional)
+
+# ─── Machine Learning ─────────────────────────────────────────────────────────
+scikit-learn>=1.4.0            # TF-IDF + Logistic Regression / SVM
+pandas>=2.1.0                  # manipulação do dataset CSV
+numpy>=1.26.0                  # operações numéricas
+joblib>=1.3.0                  # serialização do modelo treinado
+
+# ─── Embeddings (abordagem alternativa) ───────────────────────────────────────
+sentence-transformers>=2.7.0   # paraphrase-multilingual-MiniLM-L12-v2
+
+# ─── API REST ─────────────────────────────────────────────────────────────────
+fastapi>=0.110.0               # framework da API
+uvicorn[standard]>=0.27.0      # servidor ASGI
+pydantic>=2.6.0                # validação de request/response
+
+# ─── Interface demo ───────────────────────────────────────────────────────────
+streamlit>=1.32.0              # frontend da demo
+
+# ─── Notebooks / desenvolvimento ──────────────────────────────────────────────
+jupyter>=1.0.0                 # notebooks de EDA e treino
+matplotlib>=3.8.0              # gráficos no notebook
+seaborn>=0.13.0                # heatmap da confusion matrix

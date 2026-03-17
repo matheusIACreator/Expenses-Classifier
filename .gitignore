@@ -1,0 +1,97 @@
+# ─── Credenciais e variáveis de ambiente ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+secrets.json
+
+# ─── Dataset (gerado localmente, não commitar dados brutos) ───────────────────
+data/
+*.csv
+!sample_transactions.csv      # manter só a amostra pequena de exemplo
+*.parquet
+*.jsonl
+
+# ─── Modelos treinados (ficheiros pesados) ────────────────────────────────────
+models/
+*.pkl
+*.joblib
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# ─── Cache de embeddings / sentence-transformers ──────────────────────────────
+.cache/
+cache/
+embeddings_cache/
+sentence_transformers_cache/
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# ─── Ambientes virtuais ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ─── Outputs do notebook ──────────────────────────────────────────────────────
+outputs/
+figures/
+plots/
+*.png
+*.jpg
+!assets/*.png                  # manter imagens do README
+
+# ─── Docker ───────────────────────────────────────────────────────────────────
+.dockerignore
+docker-compose.override.yml
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json       # manter extensões recomendadas
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Logs e temporários ───────────────────────────────────────────────────────
+*.log
+logs/
+*.tmp
+*.temp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ─── Hugging Face Spaces ──────────────────────────────────────────────────────
+flagged/                       # pasta criada pelo Gradio/Streamlit para feedback
+
+# ─── Streamlit ────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml        # segredos do Streamlit (manter .streamlit/config.toml)
