@@ -8,7 +8,7 @@ Classifica descrições de transações bancárias em 8 categorias de despesa, u
 
 ## 🎯 Demo ao vivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://huggingface.co/spaces/mathmasago/expense-categorization)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-expenses.streamlit.app/)
 
 ---
 
@@ -77,7 +77,7 @@ Expenses-Categorization/
 
 ### Setup
 ```bash
-git clone https://github.com/mathmasago/expense-categorization
+git clone https://github.com/matheusIACreator/expense-categorization
 cd expense-categorization
 
 python -m venv .venv
@@ -202,4 +202,4 @@ Categorias com vocabulário específico e consistente — **Lazer** (Netflix, Sp
 ## 👤 Autor
 
 **Matheus Masago** — AI/ML Engineer  
-[LinkedIn](https://linkedin.com/in/mathmasago) · [GitHub](https://github.com/mathmasago) · [HuggingFace](https://huggingface.co/mathmasago)
+[LinkedIn](https://linkedin.com/in/matheusIACreator) · [GitHub](https://github.com/matheusIACreator) · [HuggingFace](https://huggingface.co/matheusIACreator)
