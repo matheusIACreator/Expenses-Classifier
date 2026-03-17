@@ -12,15 +12,6 @@ data/
 *.parquet
 *.jsonl
 
-# ─── Modelos treinados (ficheiros pesados) ────────────────────────────────────
-models/
-*.pkl
-*.joblib
-*.bin
-*.pt
-*.pth
-*.safetensors
-
 # ─── Cache de embeddings / sentence-transformers ──────────────────────────────
 .cache/
 cache/
